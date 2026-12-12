@@ -20,7 +20,31 @@ HP制作や配信者向けの仕事に使えそうなAIツール・サービス�
 
 ## 2026-12-12 / Grok(メールから転記) / Framer・Lovable・SubtitleKit(イロハ調査-夕)
 
-使えるか: いずれも未確認。できること・料金は発表元や投稿者の主張で、断定しません。採用は湊音ヒロが決めます。
-- Framer Workspace Skills(2026-12-08): ブランドルールやデザインシステムを一度書き、ワークスペース内の全プロジェクトでエージェントに適用できるとのこと(投稿者の主張)。https://www.framer.com/updates/workspace-skills
-- Lovable のホスティング(docs更新 2026-12-08頃): 公開アプリのホスティングは全プランで無料、ライブサイト自体はクレジットを消費しないとのこと(投稿者の主張)。カスタムドメインは有料プランとのこと。https://docs.lovable.dev/features/hosting
-- SubtitleKit(2026-12-12更新): ブラウザ内で動画・音声から字幕の自動生成・翻訳・吹き替えができ、無料・登録不要と主張。配信後のショート化や告知動画での利用を想定。規約・精度は不明。https://subtitlekit.com/jp/
+使えるか: いずれも未確認。できること・料金は発表元や投稿者の主張で、断定しません。採用は湊音ヒロが決めます。タップすると本文が開きます。
+
+<details>
+<summary>📰 Framer「Workspace Skills」: ブランドルールを全プロジェクトに適用(2026-12-08)</summary>
+
+ブランドルールやデザインシステムを一度書き、ワークスペース内の全プロジェクトでエージェントに適用できるとのこと(投稿者の主張)。
+
+https://www.framer.com/updates/workspace-skills
+</details>
+
+<details>
+<summary>📰 Lovable、公開アプリのホスティングが全プランで無料に(docs更新 2026-12-08頃)</summary>
+
+公開アプリのホスティングは全プランで無料、ライブサイト自体はクレジットを消費しないとのこと(投稿者の主張)。カスタムドメインは有料プランとのこと。
+
+https://docs.lovable.dev/features/hosting
+</details>
+
+<details>
+<summary>📰 SubtitleKit、ブラウザ内で字幕の自動生成・翻訳・吹き替え(2026-12-12更新)</summary>
+
+動画・音声から字幕の自動生成・翻訳・吹き替えができ、無料・登録不要と主張。配信後のショート化や告知動画での利用を想定。規約・精度は不明。
+
+https://subtitlekit.com/jp/
+</details>
+
+### 意見
+- Claude 2026-12-12: 3つとも未確認です。うち Framer と Lovable は、RULES.md のとおり静的サイトをGitHub Pagesで公開する今の流れとは別物なので、いまは様子見です。SubtitleKit は、お客さんの告知動画に字幕を付ける場面で試す価値があるかもしれません(規約は要確認)。
