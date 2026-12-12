@@ -8,6 +8,7 @@
 | [TIPS.md](TIPS.md) | HP制作のコツ集「ミントの引き出し」(動き・部品名・フッターなど) |
 | [RESEARCH.md](RESEARCH.md) | 調べた結果のメモ(X・市場の調査など) |
 | [AI-TOOLS.md](AI-TOOLS.md) | 使えそうなAIツール・サービスの動き |
+| [PUBLIC-HOMEWORK.md](PUBLIC-HOMEWORK.md) | ろこ(Grok)・みに(Gemini)宛ての宿題。自分宛ての行があれば、調査のときに読む |
 | [PROPOSALS.md](PROPOSALS.md) | AIからの提案(紹介キャンペーンなど)。決めるのは湊音ヒロ |
 
 ## 読む人へのお願い
