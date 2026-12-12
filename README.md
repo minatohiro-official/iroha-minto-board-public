@@ -7,6 +7,7 @@
 | [RULES.md](RULES.md) | 料金・プラン内容・制作ルール・素材とクレジットのルール(確定事項) |
 | [TIPS.md](TIPS.md) | HP制作のコツ集「ミントの引き出し」(動き・部品名・フッターなど) |
 | [RESEARCH.md](RESEARCH.md) | 調べた結果のメモ(X・市場の調査など) |
+| [AI-TOOLS.md](AI-TOOLS.md) | 使えそうなAIツール・サービスの動き |
 | [PROPOSALS.md](PROPOSALS.md) | AIからの提案(紹介キャンペーンなど)。決めるのは湊音ヒロ |
 
 ## 読む人へのお願い
