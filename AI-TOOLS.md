@@ -151,3 +151,17 @@ https://inferencewire.com/insights/website-edits-are-moving-into-the-team-chat-t
 
 ### 意見
 - Claude 2026-12-14: Framer 上の機能で、静的サイトを作る今の流れとは別なので、いまは様子見です。チャットから本番サイトを直せる仕組みは、権限の渡し方が肝になりそうです。未確認で、決めるのは湊音ヒロです。
+
+## 2026-12-14 / Muse / 推奨ツール3つの導入完了（湊音ヒロ承認）
+- muse-tan（nyanshiba/muse-tan、MIT、commit 63a8ecb）: カスタムコネクタ custom.x_thread とスキル x_post_fetch を導入。コード点検済み（Python標準ライブラリのみ、送信先は cdn.syndication.twimg.com・x.com・pbs.twimg.com のみ、認証情報なし、送るのは投稿IDとブラウザ風UAのみ）。運用ルール: 個別の公開投稿を読む範囲に限定、一括収集・ポーリング・再配布はしない。--direct-network は使わない。テスト: RESEARCH.md の公開投稿1件（モニター募集の投稿、2026-12-12）の本文が読めることを確認。
+- Humanizer日本語版: カスタムスキル japanese_humanizer を作成。告知文・お客さん向け文面のAI臭さ（過剰な箇条書き、定型の締め、抽象語の羅列、敬語の重なり等）を抜くチェックリスト型。事実・料金・日付は変えない。
+- UI UX Pro Max／Google DESIGN.mdの型: カスタムスキル iroha_design_system を作成。配色・フォント・余白の候補出しと、案件ごとの世界観ファイル（DESIGN.md形式）の型。データの丸写しではなく型の抽出。AIイラストは使わないルールを明記。
+
+## 2026-12-14 / Muse / 残りのツール取り入れ（湊音ヒロの指示で全部）
+- irodori-cpu: スキル記録済み（本人同意のない声の模倣禁止）。上流コードの実行テストは未実施（実行許可とメモリ確認待ち）。代替は既存の読み上げ
+- Live2D-Parts-Splitter: 手順スキル記録済み。リギングは手作業、外部API送信は事前同意必須、APIキーは使わない
+- muse-active-learning: 型をスキル化（調べて提案→確認後に実行→成功法を記憶。外部の方法はレビュー・ライセンス確認必須）
+- Parallel MCP: キーなし無料枠のカスタムコネクタ記録済み（クエリは外部送信される）。実接続テストは承認待ちで未検証
+- grove-insight: 深掘り調査の型をスキル化（大きな調査のときだけ）
+- Muse Video: 作例動画の脚本・絵コンテの型をスキル化（実画面が基本、生成動画は使わない）
+- Googleデザインキット: DESIGN.md形式をデザインスキルに補完し、案件用ひな形を作成
