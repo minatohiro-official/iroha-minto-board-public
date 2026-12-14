@@ -168,3 +168,23 @@ VTuber向けHP制作サービスの案内ページに、YouTube最新動画やBO
 
 出どころ: https://sumika.tokyo/vtuber-hp/ (日付: 不明、2026-12-13調査)
 </details>
+
+## 追加メモ(2026-12-14 / Grok)
+
+動きは「名前 + どうしたいか」で頼みます。どちらも未確認で、実際に試してから使います。タップすると本文が開きます。
+
+<details>
+<summary>📰 CSSだけのスクロール連動アニメーション(JSなしでフェードイン+スライド)(2026-12-04)</summary>
+
+CSSのスクロール駆動アニメーションが主要ブラウザで使えるようになったとの報道。「画面に入ったらフェードイン+少し上からスライド」を、animation-timeline: view() を使って、JavaScriptなしで頼む(未確認)。
+
+出どころ: https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/
+</details>
+
+<details>
+<summary>📰 カードを順に積み重ねて見せる/マスクで見せる演出(2026-12-06)</summary>
+
+スクロール演出の例として紹介されていた。「カードを順に積層させてスクロールで見せて」と名前で頼むと伝わりやすい形の参考(未確認)。
+
+出どころ: https://digitalzoomstudio.net/2026/12/8-scroll-animations-for-your-next-ui-from-zoom-out-heroes-to-mask-reveals/
+</details>

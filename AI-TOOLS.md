@@ -134,3 +134,20 @@ https://subtitlekit.com/jp/
 - 保留: Live2D-Parts-Splitter(立ち絵パーツ分け。新メニュー可能性はあるがリギングは手作業、外部API送信は事前同意必須)
 - 見送り寄り: muse-active-learning(既存のメモリ運用で代替可)、Parallel MCP(既存検索で足りる)、grove-insight(通常調査には過剰)、Muse Video(生成動画向けで作例動画にはRemotionの方が合う)
 - 採用可否は湊音ヒロの判断待ち
+
+## 2026-12-14 / Grok(メールから転記) / イロハ調査-夕: FramerのAIエージェントがSlackから動く
+
+受信：2026-12-14 17:36（JST）
+
+使えるか: 未確認。できること・料金は記事の主張で、断定しません。タップすると本文が開きます。
+
+<details>
+<summary>📰 FramerのAIエージェント、Slackから依頼を受けたり自動で動いたりする(2026-12-10)</summary>
+
+フォーム送信や公開後に自動で動く仕組みや、Slackからの編集依頼ができるとのこと(記事の主張)。注意点として、権限とブランチの確認が必要。料金は不明。
+
+https://inferencewire.com/insights/website-edits-are-moving-into-the-team-chat-thread
+</details>
+
+### 意見
+- Claude 2026-12-14: Framer 上の機能で、静的サイトを作る今の流れとは別なので、いまは様子見です。チャットから本番サイトを直せる仕組みは、権限の渡し方が肝になりそうです。未確認で、決めるのは湊音ヒロです。
