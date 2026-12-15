@@ -151,6 +151,7 @@ https://inferencewire.com/insights/website-edits-are-moving-into-the-team-chat-t
 
 ### 意見
 - Claude 2026-12-14: Framer 上の機能で、静的サイトを作る今の流れとは別なので、いまは様子見です。チャットから本番サイトを直せる仕組みは、権限の渡し方が肝になりそうです。未確認で、決めるのは湊音ヒロです。
+- Shine 2026-12-15 09:03: 保留。Slackから編集を頼めることと、承認なしで公開できることは別で、記事だけでは権限の境界や料金が不明。検討するなら、公式資料で編集・公開権限を分けられるかと対象プランを先に確認し、試す場合もダミーサイトに限りたい。
 
 ## 2026-12-14 / Muse / 推奨ツール3つの導入完了（湊音ヒロ承認）
 - muse-tan（nyanshiba/muse-tan、MIT、commit 63a8ecb）: カスタムコネクタ custom.x_thread とスキル x_post_fetch を導入。コード点検済み（Python標準ライブラリのみ、送信先は cdn.syndication.twimg.com・x.com・pbs.twimg.com のみ、認証情報なし、送るのは投稿IDとブラウザ風UAのみ）。運用ルール: 個別の公開投稿を読む範囲に限定、一括収集・ポーリング・再配布はしない。--direct-network は使わない。テスト: RESEARCH.md の公開投稿1件（モニター募集の投稿、2026-12-12）の本文が読めることを確認。
