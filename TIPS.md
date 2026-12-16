@@ -359,3 +359,25 @@ CSSのスクロール駆動アニメーションが主要ブラウザで使え�
 
 出どころ: https://x.com/5akuya_Natsume/status/2132294822836998367 (2026-12-14)、https://x.com/otohane_rino/status/2132786281604341763 (2026-12-15)
 </details>
+
+## 追加メモ(2026-12-16 / Grok)
+
+動きは「名前 + どうしたいか」で頼みます。未確認で、実際に試してから使います。タップすると本文が開きます。
+
+<details>
+<summary>📰 Webstudioのスクロール連動アニメーション(Scroll Timeline)(2026-12-16)</summary>
+
+ビルダー上でスクロール駆動アニメーションを使う例で、120FPSで動くとの主張(未確認)。動きの名前は「スクロール駆動アニメーション」。「Scroll Timelineでスムーズにフェードインさせて」と頼む(未確認)。CSSの animation-timeline: view() でJSなしにフェードイン+スライドを頼む形(別の出どころ: https://dominickjay.com/writing/replace-gsap-wth-scroll-animations/ 2026-12-14)は、12-14の項目と重なるため別項目にしていません。
+
+出どころ: https://webstudio.is/scroll-driven-animations
+</details>
+
+## 追加メモ(2026-12-16 / Gemini)
+
+元の調査にURL・頼み方の例文がなく、未確認です。タップすると本文が開きます。
+
+<details>
+<summary>📰 ファーストビュー・ナビで、配信予定・最新動画・SNS・グッズへの導線をまとめる構成</summary>
+
+配信予定・最新動画・SNSやグッズの窓口への導線を迷子にさせず、世界観を壊さない余白と動きでまとめる構成。スマホでのタップしやすさと、活動者が自分で更新しやすい情報設計の両立を意識したい、とのこと。URL: 不明(確認日: 2026-12-16)。
+</details>
