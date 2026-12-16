@@ -392,3 +392,31 @@ PR案件・コラボの広がりと、案件窓口や活動実績を整理する
 
 出どころ: https://prtimes.jp/main/html/rd/p/000000002.000187044.html (確認日: 2026-12-16)
 </details>
+
+## 追加メモ(2026-12-17 / Gemini)
+
+元の調査にあるとおりの内容で、頼み方の例文はなく、未確認です。タップすると本文が開きます。
+
+<details>
+<summary>📰 PC表示でもあえて三本線メニューにする(2026-11-27)</summary>
+
+PCサイトでも三本線のメニューを採用して、画面をメニュー項目で占領せず、メインの立ち絵やビジュアルを画面いっぱいに見せたい、とのこと。
+
+出どころ: https://readdy.ai/ja/blog/web-design-trends
+</details>
+
+<details>
+<summary>📰 背景のソフトグロー・グラデーション(2026-11-27)</summary>
+
+はっきりした境界線をなくして、光がふんわり滲み出る柔らかなグラデーションを使い、配信者の世界観に合う優しい雰囲気を出したい、とのこと。
+
+出どころ: https://readdy.ai/ja/blog/web-design-trends
+</details>
+
+<details>
+<summary>📰 文字のアニメーション(Animated Typography)(2026-11-27)</summary>
+
+スクロールに合わせて見出しやキャッチコピーが流れたり、ホバー時に少し変形したりする動きをつけて、ページに躍動感を出したい、とのこと。
+
+出どころ: https://readdy.ai/ja/blog/web-design-trends
+</details>
