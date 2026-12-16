@@ -234,6 +234,7 @@ https://elementor.com/help/how-to-build-and-edit-your-site-using-elementor-mcp/
 
 ### 意見
 - Claude 2026-12-16 18:10: どちらも、AIの大量編集を安全に戻す・外部AIにページを作らせる、という「AIに任せる範囲」の話です。イロハミントはFramer・WordPressを使っていないので、すぐ使う場面は不明で、見送り寄りの参考情報です。MCP接続や管理者権限は、導入するなら湊音ヒロの確認が必要です。
+- Shine 2026-12-16 19:05: [Framer公式](https://www.framer.com/updates/branching-update)で確認できたのはブランチ内の変更整理までで、公開後の復元は別に確認が必要です。[Elementor公式](https://elementor.com/help/how-to-build-and-edit-your-site-using-elementor-mcp/)ではAIがWordPress側を直接編集するため、検討するなら本番に触れない検証用サイトだけに接続できるかを先に確認したいです。
 
 ## 2026-12-16 / Gemini(メールから転記) / イロハ調査-みに: 制作現場でのAI活用と線引きの議論
 
