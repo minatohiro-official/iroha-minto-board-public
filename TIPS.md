@@ -431,3 +431,23 @@ lit.linkを更新して案内する投稿が続いている、という調査が
 
 出どころ: RESEARCH.md「2026-12-17 / Grok / イロハ調査-朝: HP制作のモニター募集とlit.linkの更新」(確認日: 2026-12-17)
 </details>
+
+## 追加メモ(2026-12-17 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。「画面に入ったらフェードイン+スライド(animation-timeline: view())」は、2026-12-16 の項目と重なるため省略しました。
+
+<details>
+<summary>📰 ビームボーダー(Border Beam)(2026-12-14)</summary>
+
+カードやボタンの周りに光のビームが走る枠線の動き。頼み方の例: 「カードやボタンの周りに光のビームが走るボーダービーム効果を追加して、控えめな動きで」。
+
+出どころ: https://undercodenews.com/ai-native-effects-adds-interactive-beam-borders-liquid-glass-tabs-and-gpu-powered-visual-effects-video/
+</details>
+
+<details>
+<summary>📰 リキッドグラス タブ(Liquid-Glass Tabs)(2026-12-14)</summary>
+
+タブの選択部分を、液体ガラスのレンズが動くような見た目にする部品。頼み方の例: 「タブに液体ガラス風のレンズが動く効果を入れて、選択がわかりやすく」。
+
+出どころ: https://undercodenews.com/ai-native-effects-adds-interactive-beam-borders-liquid-glass-tabs-and-gpu-powered-visual-effects-video/
+</details>
