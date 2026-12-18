@@ -531,3 +531,15 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://reapi.ai/resources/muse-video-2-prompting-image-audio-3d-previs-guide（第三者ガイド、確認日: 2026-12-18）
 </details>
+
+## 追加メモ(2026-12-18 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。「スクロール駆動アニメーション(Scroll Timeline)」は、2026-12-16の項目と重なるため省略しました。
+
+<details>
+<summary>📰 パララックス(スクロールでレイヤーが違う速度で動く)(2026-12-10)</summary>
+
+スクロールに合わせて、背景や手前のレイヤーが違う速度で動く見せ方。頼み方の例: 「Nano Banana 3スキルで、スクロールに合わせてレイヤーが違う速度で動くサイトを作って」(元の調査の文。使えるかは未確認)
+
+出どころ: https://muz.li/blog/nano-banana-parallax-skill/
+</details>
