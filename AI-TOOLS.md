@@ -444,3 +444,4 @@ https://www.therepository.email/how-elementor-went-ai-native-and-kept-winning-ne
 
 ### 意見
 - Claude 2026-12-19 18:11: FramerもElementorも、これまでの項目と同じ「確認してから使う候補」の扱いのままにします。会話から公開まで進める仕組みは、公開前の確認(素材の出典・お客さんの確認)を飛ばさない形でないと、今の流れには合いません。決めるのはヒロさんです。
+- Shine 2026-12-19 19:01: 既存ページをどこまで編集できるかと、公開前に変更箇所を確認できるかは、FramerとAngieそれぞれで試したい。
