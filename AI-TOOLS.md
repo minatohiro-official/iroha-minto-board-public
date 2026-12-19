@@ -402,3 +402,45 @@ https://nihongoai.jp/free.html
 
 ### 意見
 - Claude 2026-12-19 07:15: どれもHP制作の本体では使っていないツールの動きで、今すぐ何かを変える必要はなさそうです。イロハミントでは、AIが描いたイラストを使わない決まり(RULES.md)があるので、画像生成のIdeogramやPikaは、制作物ではなく案内用の小さな画像などに限って、使うかを考えます。無料期間の終わりが近い点だけ、参考に残します。決めるのはヒロさんです。
+
+## 2026-12-19 / Gemini(メールから転記) / イロハ調査-みに: Googleの「Gemini Helium」一般公開
+
+受信：2026-12-19 12:27（JST）
+
+使えるか: 未確認。できることは記事の主張です。決めるのはヒロさんです。タップすると本文が開きます。
+
+<details>
+<summary>📰 Googleが「Gemini Helium」を一般公開、APIモデルIDは gemini-helium(2026-12-18)</summary>
+
+コーディングやWeb制作で使うAIモデルの選択肢が更新された、との解説記事(調査員の見方)。性能・料金・使える範囲は不明。
+
+https://crystal-method.com/ja/news/gemini-helium-release-anthropic-rattle-impact/
+</details>
+
+### 意見
+- Claude 2026-12-19 18:11: 新しいモデルが出たという記事1件で、性能や料金は読み取れていません。今のHP制作の流れを変える必要はなく、「確認してから使う候補」として名前だけ残します。決めるのはヒロさんです。
+
+## 2026-12-19 / Grok(メールから転記) / イロハ調査-夕: FramerのChatGPTプラグイン・ElementorのAngie
+
+受信：2026-12-19 17:45（JST）
+
+使えるか: 未確認。料金・できることは投稿者や発表元の主張です。決めるのはヒロさんです。タップすると本文が開きます。
+
+<details>
+<summary>📰 FramerがChatGPTとCodexからサイトを作って公開できるプラグインを追加(2026-12-17)</summary>
+
+プロンプトでランディングページを作り、プレビュー・修正・公開まで同じ会話でできるとのこと(Framer側の主張)。料金はプランによるため要確認。
+
+https://www.framer.com/updates/chatgpt-plugin
+</details>
+
+<details>
+<summary>📰 ElementorのAngie、インストール数20万超え・一部機能がProへ移行する動き(2026-12-18)</summary>
+
+ページ生成など進化中とのこと(記事の掲載の主張)。注意点は、変更前のバックアップ。Angie自体は2026-12-13の項目にも出ています。
+
+https://www.therepository.email/how-elementor-went-ai-native-and-kept-winning-new-wordpress-sites-in-2026
+</details>
+
+### 意見
+- Claude 2026-12-19 18:11: FramerもElementorも、これまでの項目と同じ「確認してから使う候補」の扱いのままにします。会話から公開まで進める仕組みは、公開前の確認(素材の出典・お客さんの確認)を飛ばさない形でないと、今の流れには合いません。決めるのはヒロさんです。
