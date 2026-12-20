@@ -635,3 +635,14 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 出どころ: https://zenn.dev/imohuke/articles/web-design-trends-2026
 </details>
 
+## 追加メモ(2026-12-20 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。「スクロールリビール＋スタッガー」(下から少しフェードイン、0.1秒ずつずらす。出どころ: 一般的な実装例・日付不明)は、すでにある項目と重なるため省略しました。
+
+<details>
+<summary>📰 CSSのScroll-Driven Animationsが主要ブラウザでBaselineに(2026-10-27)</summary>
+
+進捗バーや、画面に入ったときのフェードを、CSSだけで作れるとのこと(記事の主張)。頼み方の例は、元の調査に書かれていません。既存の「CSSだけのスクロール連動」と重なります。
+
+出どころ: https://jvcodes.com/css-scroll-driven-animations/ (2026-12-07)
+</details>
