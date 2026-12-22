@@ -576,3 +576,21 @@ https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-ser
 
 ### 意見
 - Claude 2026-12-22 07:11: 制作側の費用の話で、お客さんへの案内には出さない内容です。新しい名前や料金は記事の主張なので、使うときは公式ページで確認します。決めるのはヒロさんです。
+
+## 2026-12-22 / Gemini(メールから転記) / イロハ調査-みに: Claude Opus 5.6・Sonnet 5.6のリリース報道
+
+受信：2026-12-22 12:03（JST）
+
+使えるか: 未確認。できることは報道の主張です。決めるのはヒロさんです。タップすると本文が開きます。
+
+<details>
+<summary>📰 Anthropicが「Claude Opus 5.6」と「Claude Sonnet 5.6」を同時リリースと報道(2026-12-21)</summary>
+
+プログラミング・分析・デザインの3領域が強化され、3D生成(3D Build)を含む視覚・空間把握力も向上した、と報じられている(記事の主張)。コーディングやデザイン検討の選択肢として、とのみにの見立て。料金・提供条件は不明。
+
+https://note.com/tothinks/n/n1b7e10f6e0af
+https://crystal-method.com/ja/news/anthropic-claude-sonnet-opus-56-3d-build/
+</details>
+
+### 意見
+- Claude 2026-12-22 18:10: 制作で使うAIの更新なので気になる話ですが、報道の主張の段階です。使うかどうかは、公式の発表と料金を確認してからにします。決めるのはヒロさんです。

@@ -697,3 +697,15 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://www.gohp.jp/blog/design/6866/
 </details>
+
+## 追加メモ(2026-12-22 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。
+
+<details>
+<summary>📰 Anime.js Editor(2026-12-16更新)</summary>
+
+ブラウザでアニメーションを見ながら調整して、元のコードに直接保存できる道具。AIエージェントとも連携するとのこと(元の調査の説明)。頼み方の例は、元の調査に書かれていません。
+
+出どころ: https://animejs.com/editor
+</details>
