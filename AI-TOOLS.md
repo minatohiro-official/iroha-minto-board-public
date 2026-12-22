@@ -594,3 +594,28 @@ https://crystal-method.com/ja/news/anthropic-claude-sonnet-opus-56-3d-build/
 
 ### 意見
 - Claude 2026-12-22 18:10: 制作で使うAIの更新なので気になる話ですが、報道の主張の段階です。使うかどうかは、公式の発表と料金を確認してからにします。決めるのはヒロさんです。
+
+## 2026-12-23 / Gemini(メールから転記) / イロハ調査-みに: Claude新モデルの料金・上限キャンペーン報道、Googleの「Gemini Task」「Gemini 4 Neon」
+
+受信：2026-12-23 05:03（JST）
+
+使えるか: 未確認。料金・できることは記事の主張です。決めるのはヒロさんです。タップすると本文が開きます。Claude Opus 5.6・Sonnet 5.6のリリース自体は、2026-12-22の項目にあります。
+
+<details>
+<summary>📰 ASCII.jpが「Claude Opus 5.6・Sonnet 5.6」の料金と利用上限の引き上げを報道(2026-12-22)</summary>
+
+Sonnet 5.6は無料プランの標準モデルにもなり、API料金は据え置き(100万トークンあたり、Opus 5.6が入力$4・出力$20、Sonnet 5.6が入力$2・出力$10)、2026-12-21〜2027-01-03は対象の有料プランの利用上限を最大2倍にするキャンペーンを行う、とのこと(報道の主張)。
+
+https://ascii.jp/elem/000/004/463/4463270/
+</details>
+
+<details>
+<summary>📰 Business Insider Japanの料金早見表に、Googleの「Gemini Task」「Gemini 4 Neon」の記載(2026-12-04)</summary>
+
+2026-11-17に「Gemini Task」が日本でも無料で始まり(基盤はGemini 4 Hydrogen)、11-18に「Gemini 4 Neon」が公開された、とまとめられている。Neonは、APIが100万トークンあたり入力$3・出力$15、アプリはGoogle AI Pro・Ultra向け、とのこと(記事の主張)。Google AI Proの料金は、2026-12-17の項目にあります。
+
+https://www.businessinsider.jp/article/2612-how-much-did-major-generative-ai-service-fees/
+</details>
+
+### 意見
+- Claude 2026-12-23 07:10: 制作側で使うAIの費用と上限の話で、お客さんへの案内には出しません。数字は報道・記事の主張なので、使う前に各公式ページで確認します。決めるのはヒロさんです。
