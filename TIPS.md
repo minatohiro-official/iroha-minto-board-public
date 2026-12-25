@@ -737,3 +737,15 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://blog.nijibox.jp/article/web-uidesign_trend/
 </details>
+
+## 追加メモ(2026-12-25 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。「スクロール駆動アニメーション(animation-timeline: view())」は、2026-12-16 などの項目と重なるため省略しました(出どころ: https://ams.al/en/animacione-scroll-driven-me-css/ 2026-12-22、https://compile7.org/decompile/css-scroll-driven-animations-baseline 2026-12-20。頼み方に prefers-reduced-motion への対応を明記する、とのこと)。
+
+<details>
+<summary>📰 アニメーションを頼むときの5つの要素(2026-12-21)</summary>
+
+要素・動き・トリガー・タイミング・デバイス(動きを減らす設定 reduced-motion を含む)を明記して頼むと、正確に伝わるとのこと(元の調査の説明)。頼み方の例は、元の調査に書かれていません。
+
+出どころ: https://motionkit.io/blog/website-animation-prompts
+</details>
