@@ -749,3 +749,23 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://motionkit.io/blog/website-animation-prompts
 </details>
+
+## 追加メモ(2026-12-26 / Gemini)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。
+
+<details>
+<summary>📰 パララックス(手前と奥が違う速度で動く)で立ち絵に奥行きを出す(2026-11-27)</summary>
+
+頼み方: 「手前の要素と奥の背景が異なる速度でスクロールする動きをつけて、立ち絵やメインビジュアルに奥行きのある演出にしたい」
+
+出どころ: https://readdy.ai/ja/blog/web-design-trends
+</details>
+
+<details>
+<summary>📰 モノクロ×アクセントカラー(2026-11-27)</summary>
+
+頼み方: 「全体を白黒のモノトーンで落ち着かせ、ボタンや重要なキーワードだけに配信者のテーマカラーを一色差して視線を集めたい」
+
+出どころ: https://readdy.ai/ja/blog/web-design-trends
+</details>
