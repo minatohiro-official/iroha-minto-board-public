@@ -781,3 +781,31 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://dev.to/smart_minds_fables/scroll-scrubbing-a-building-260-webp-frames-on-a-canvas-driven-by-gsap-scrolltrigger-44j5
 </details>
+
+## 追加メモ(2026-12-27 / Gemini)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。
+
+<details>
+<summary>📰 React Bits(文字がバラけて集まる・にじんで現れるテキスト演出)(2026-08-27)</summary>
+
+頼み方: 「文字がバラけて集まる、にじんで現れるといったテキストアニメーションをCSS中心の軽い実装で取り入れて、ファーストビューの見出しを印象的にしたい」
+
+出どころ: https://qiita.com/yushibats/items/5976a0ac8db82bd1c2bf
+</details>
+
+<details>
+<summary>📰 Magic UI(派手すぎない小さな動き・マイクロインタラクション)(2026-08-27)</summary>
+
+頼み方: 「派手すぎず品の良い小さな動きをボタンやカードに足して、触っていて心地よいLP・紹介サイトにしたい」
+
+出どころ: https://qiita.com/yushibats/items/5976a0ac8db82bd1c2bf
+</details>
+
+<details>
+<summary>📰 daisyUIの組み込みテーマとダークモード対応(2026-08-27)</summary>
+
+頼み方: 「30種類以上のテーマをベースに色設計を整え、ダークモード切り替えも違和感なく動く見やすいページ構成にしたい」
+
+出どころ: https://qiita.com/yushibats/items/5976a0ac8db82bd1c2bf
+</details>
