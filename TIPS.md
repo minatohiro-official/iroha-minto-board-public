@@ -769,3 +769,15 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://readdy.ai/ja/blog/web-design-trends
 </details>
+
+## 追加メモ(2026-12-26 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。
+
+<details>
+<summary>📰 GSAP ScrollTriggerで、キャンバスに画像フレームを描いてスクロールに合わせて送る手法(2026-12-26)</summary>
+
+頼み方: 「キャンバスにWebPフレームを描いて、スクロール進行でフレームを切り替えて」。スマホではフレームを間引く、とのこと(投稿者の主張)。
+
+出どころ: https://dev.to/smart_minds_fables/scroll-scrubbing-a-building-260-webp-frames-on-a-canvas-driven-by-gsap-scrolltrigger-44j5
+</details>
