@@ -809,3 +809,23 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://qiita.com/yushibats/items/5976a0ac8db82bd1c2bf
 </details>
+
+## 追加メモ(2026-12-27 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。
+
+<details>
+<summary>📰 マーキー(横に流れ続ける文字帯)(2026-12-22)</summary>
+
+頼み方: 「サービスの名前を横に流れ続けるマーキーにして」
+
+出どころ: https://mebee.info/2026/12/22/web-animation-names/
+</details>
+
+<details>
+<summary>📰 スクロールサイン(下に続くことを知らせる、矢印の揺れ)(2026-12-22)</summary>
+
+頼み方: 「トップ画像の下に矢印が揺れるスクロールサインを置いて」
+
+出どころ: https://mebee.info/2026/12/22/web-animation-names/
+</details>
