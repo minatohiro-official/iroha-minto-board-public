@@ -852,3 +852,23 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://www.livecast.co.jp/magazine/quiet-ui-2026-design-trend-background/
 </details>
+
+## 追加メモ(2026-12-28 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。
+
+<details>
+<summary>📰 フェードアップ(スクロールで画面に入ったら、少し下からふわっと出す)(2026-12-22)</summary>
+
+頼み方: 「各セクションを、スクロールで下からフェードアップにして(0.8秒くらい)」
+
+出どころ: https://mebee.info/2026/12/22/web-animation-names/
+</details>
+
+<details>
+<summary>📰 パララックス(背景をゆっくり動かして奥行きを出す)の使いどころ(2026-12-27)</summary>
+
+ブランド紹介のページに限り、料金のページでは避ける。prefers-reduced-motion(動きを減らす設定)への対応を忘れない。頼み方は元の調査になし。
+
+出どころ: https://www.issoh.co.jp/column/details/21933/
+</details>
