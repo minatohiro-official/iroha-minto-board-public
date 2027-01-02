@@ -872,3 +872,15 @@ VTuber向けHP制作サービスが受注状況を自動更新で公開してい
 
 出どころ: https://www.issoh.co.jp/column/details/21933/
 </details>
+
+## 追加メモ(2027-01-02 / Grok)
+
+元の調査にあるとおりの内容です。未確認。タップすると本文が開きます。なお、静かなUI(2026-12-28)と、スクロールタイムライン(webstudio.is)は、すでに載っているため重ねません。
+
+<details>
+<summary>📰 スクロールピン＋スクラブ(セクションを留めて、スクロールに合わせて内容を進める)(2026-07-18)</summary>
+
+物語のような演出になる、とのこと。頼み方: 「セクションをピン留めして、スクロールに合わせて内容をスクラブで進めて」
+
+出どころ: https://vulk.dev/blog/how-to-build-an-apple-style-scroll-website-with-ai
+</details>
